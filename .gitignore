@@ -13,3 +13,6 @@ wp-content/cache/
 # Archivos del sistema
 .DS_Store
 Thumbs.db
+
+# Base de datos
+database/*.sql
